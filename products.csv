@@ -1,0 +1,4 @@
+name,cost,shipping,commission_rate,return_rate,return_loss
+T恤,30,5,0.05,0.15,8
+帆布包,18,4,0.05,0.10,6
+卫衣,55,8,0.05,0.20,10

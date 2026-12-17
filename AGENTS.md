@@ -1,51 +1,60 @@
 ﻿# AGENTS.md
 
-这个仓库是我学 Python 的练习场，里面有 4 个小工具。
-给 AI 看：改代码前先读这个文件。
+<!-- 给 AI 读的项目说明。每段都要能对应到真实的东西：命令、文件、行为。填完把注释删掉。 -->
+
+## 这是什么
+
+<!-- 一句话：这个仓库是干什么的 -->
+电商练习项目
 
 ## 目录
 
-- `calc/`  加减法计算器
-- `wc/`    统计文本文件的行数、词数、字符数
-- `price/` 电商保本价计算（`price.py` 单个、`batch.py` 批量）
-- `sell/`  商品卖点生成（拼 prompt、调 DeepSeek、切结果）
+<!-- 每个文件夹是什么 -->
+
+- `calc/` ：没有作用，是之前其他项目练习保留的
+- `wc/` ：没有作用，是之前其他项目练习保留的
+- `price/` ：货品保本计算器
+- `sell/` ：接入llm，自动生成3条货品卖点词条
 
 ## 怎么跑
 
+<!-- 每个工具怎么启动。写完整命令，写清先 cd 到哪 -->
+
 ```cmd
-cd /d D:\vibe-demo
-python -m pytest -q                # 跑全部测试，期望全绿
+cd d/ d:\vibe-demo\price
+python price.py  30 5 0.05 0.15 8
 
-cd price
-python price.py 30 5 0.05 0.15 8   # 单个商品保本价
-python batch.py                     # 批量（读 products.csv）
-
-cd ..\sell
-python gen_ads.py                   # 生成卖点（需要环境变量 DEEPSEEK_API_KEY）
 ```
+
+## 怎么测
+
+```cmd
+
+```
+
+期望：
 
 ## 约定
 
-- 新功能写成独立函数，不要塞进 `if __name__ == "__main__":`
-- 测试文件 `test_*.py`，函数名 `test_*`
-- 每个新函数至少 1 个测试
-- 读文件必须写 `encoding="utf-8"`
+<!-- 写代码时要遵守的。越具体越好，能指到某个文件最好 -->
+
+-
 
 ## 禁区
 
-- 不许修改已有测试的断言
-- 不许提交 API key / 密钥
-- 不许 `git push --force`、`rm -rf`
-- 新增依赖要先跟我说
+<!-- 不许做的事，包括危险命令 -->
+
+- 不许提交任何 API key / 密钥
 
 ## 什么算完成
 
-1. `python -m pytest -q` 全绿
-2. 真跑一次命令，看到输出
-3. `git add -A` + `git commit`
+<!-- 一条任务算做完的标准 -->
+
+1.
+2.
 
 ## 已知的坑
 
-- `batch.py` 要先 `cd price` 再跑，否则找不到 `products.csv`
-- `def` 别打成 `dev`
-- 函数名别被变量名覆盖：写 `ads = parse_ads(text)`，不是 `parse_ads = parse_ads(text)`
+<!-- 你踩过的，一条一行 -->
+
+-

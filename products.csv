@@ -1,0 +1,4 @@
+name,material,price,cost,shipping,commission_rate,return_rate,return_loss
+棉麻衬衫,棉麻,89,30,5,0.05,0.15,8
+帆布包,帆布,69,18,4,0.05,0.10,6
+卫衣,纯棉,129,55,8,0.05,0.20,10

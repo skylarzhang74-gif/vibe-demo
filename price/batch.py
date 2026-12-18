@@ -1,7 +1,7 @@
 import csv
 from price import break_even
 
-with open("products.csv",encoding='utf-8') as f:
+with open("../products.csv",encoding='utf-8') as f:
     for row in csv.DictReader(f):
         p= break_even(
             float(row["cost"]),

@@ -1,6 +1,7 @@
 import csv
 
 from reply import reply
+from collections import Counter
 
 APOLOGY = ("抱歉","对不起")
 SOLUTION = ("退","换","补", "联系", "处理")
@@ -18,6 +19,7 @@ def check(text):
 def main():
     passed = 0
     total = 0
+    counts=Counter()
     with open("reviews.csv","r",encoding="utf-8") as f:
         for row in csv.DictReader(f):
             text=reply(row["review"].strip())
@@ -26,12 +28,15 @@ def main():
             if reason:
                 print(f"❌ {row["review"][:10]} => {reason}")
                 print(f"回复： {text}")
+                for r in reason:
+                    counts[r] += 1
             else:
                 passed += 1
                 print(f"✅ {row['review'][:10]}…")
         
     print(f"\n通过率：{passed}/{total} = {passed / total:.0%}")
-    return passed,total,passed/total
+    print(counts.most_common())
+    return passed,total,counts
 
 
 if __name__=="__main__":

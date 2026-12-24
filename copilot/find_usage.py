@@ -1,6 +1,5 @@
 import sys
 from pathlib import Path
-from unicodedata import name
 
 
 def find_usage(name, root):

@@ -1,0 +1,9 @@
+$kind: collection
+variables:
+  base_url: https://api.deepseek.com
+auth:
+  - id: 21e2cd10-dd0d-4073-aa07-b70e5dd4fc06
+    type: bearer
+    name: Bearer Token
+    credentials:
+      token: "{{vault:sktoken}}"

@@ -1,0 +1,9 @@
+name,expected_file
+count_lines,wc.py
+count_words,wc.py
+break_even,price.py
+build_prompt,sell.py
+parse_ads_json,sell.py
+call_llm,call_llm.py
+check,check_replies.py
+find_usage,find_usage.py

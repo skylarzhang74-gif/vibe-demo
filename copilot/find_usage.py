@@ -10,7 +10,7 @@ def find_usage(name, root):
         for i, line in enumerate(
             path.read_text(encoding="utf-8").splitlines(), start=1
         ):
-            print(f"{path}:{i}: {line.strip()}")
+            # print(f"{path}:{i}: {line.strip()}")
             if name in line:
                 hits.append(f"{path}:{i}: {line.strip()}")
     return hits
